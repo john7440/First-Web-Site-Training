@@ -1,63 +1,24 @@
-# ECO - Recycling for a Greener Future
+# ECO | Recycling for a Greener Future
 
-Site vitrine en HTML/CSS pour une landing page (responsive) sur le recyclage, construite à partir de sections type “Hero”, “Cards”, “Services/Accordéon”.
-Le projet est composé principalement d’un `index.html`, d’un `styles.css` et d’assets (images/icônes) dans un dossier `images/`
+Page d’accueil responsive réalisée en HTML et CSS pour s’exercer à l’intégration web. Elle présente une activité fictive de recyclage et de gestion des déchets.
 
-## Sommaire
-- [Apreçu des sections](#aperçu-des-sections) 
-- [Prérequis](#prérequis) 
-- [Installation](#installation) 
-- [Structure](#structure-du-projet)
-- [Crédits](#crédits)
-- [Licence](#licence)
-  
+## Aperçu
 
-## Aperçu des sections
-- Header + navigation (version desktop + version mobile avec bouton “Menu”)
-- Hero (titre + 4 images rondes)
-- Section “Cards” (grande carte + image + stats)
-- Section “Sustainable Waste Management” (accordéon + image)
-- Section “Our waste services” (grille de 6 cartes, dont une carte “CTA”)
-- Section "Transforming waste into resources"
-- Section "Partners"
-- Section "Social links"
-- Footer
+- En-tête et menu adapté aux petits écrans
+- Bannière, cartes, chiffres clés et partenaires
+- Accordéon natif HTML (`details` et `summary`) pour les services
+- Grille de services, appels à l’action et pied de page
 
-## Prérequis
-- Un navigateur web récent (Chrome/Firefox/Edge/Safari)
-- Optionnel : VS Code + extension “Live Server” pour un rafraîchissement automatique
+Les liens de démonstration du pied de page et certains appels à l’action sont des espaces réservés. Le site n’a ni backend, ni build, ni téléchargement de dépendances.
 
-## Installation
-1. Télécharger/cloner le projet
-   ```bash
-   git clone https://github.com/john7440/First-Web-Site-Training.git
-   ```
-3. Ouvrir `index.html` dans le navigateur, ou lancer un serveur local (recommandé):
-   - VS Code → clic droit sur `index.html` → “Open with Live Server”
-     
-## Structure du projet
+## Ouvrir le site
 
-```txt
-project/
-├─ index.html
-├─ styles.css
-└─ images/
-   ├─ eco-logo.png
-   ├─ hands.jpg
-   ├─ background1.jpg
-   ├─ background2.jpg
-   ├─ service-1.jpg ... service-5.jpg
-   ├─ icon-leaf.png(etc.)
-```
+Après avoir cloné le dépôt, ouvrir [index.html](index.html) dans un navigateur. Pour un rafraîchissement automatique, on peut aussi utiliser Live Server dans VS Code.
+
+- [index.html](index.html) : structure et contenu de la page
+- [styles.css](styles.css) : mise en page, styles et adaptations responsive
+- [images/](images/) : images, icônes et logos
+
 ## Crédits
-- Polices : Google Fonts (Roboto, Unbounded)
-  
-## Licence
-Ce site est une reproduction partielle (landing page de la partie home) de https://nicepage.com/fr/website-templates/preview/transformer-les-dechets-6453796?device=desktop a des fins d'apprentissage personnel de html et css 
 
-
-
-
-
-
-
+Reproduction partielle d’un [modèle Nicepage](https://nicepage.com/fr/website-templates/preview/transformer-les-dechets-6453796?device=desktop), réalisée à des fins d’apprentissage. Les polices Roboto et Unbounded sont chargées depuis Google Fonts.
